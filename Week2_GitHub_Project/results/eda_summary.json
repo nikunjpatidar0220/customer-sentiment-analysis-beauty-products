@@ -1,0 +1,184 @@
+{
+  "review_rows": 1094411,
+  "rating_distribution": {
+    "1": 61223,
+    "2": 53032,
+    "3": 81816,
+    "4": 199389,
+    "5": 698951
+  },
+  "mean_rating": 4.299158177320952,
+  "sentiment_proxy_from_rating": {
+    "positive_rating_4_5": 898340,
+    "positive_pct": 82.08433577513384,
+    "neutral_rating_3": 81816,
+    "neutral_pct": 7.475802052428201,
+    "negative_rating_1_2": 114255,
+    "negative_pct": 10.439862172437959
+  },
+  "valid_rating_1_to_5": 1094411,
+  "invalid_rating_count": 0,
+  "review_date_min": "2008-08-28",
+  "review_date_max": "2023-03-21",
+  "review_text_character_length": {
+    "n_nonmissing": 1092967,
+    "mean": 320.57708055229483,
+    "median": 263.0,
+    "p25": 172.0,
+    "p75": 402.0,
+    "max": 6448
+  },
+  "review_fields_missing": {
+    "Unnamed: 0": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "author_id": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "rating": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "is_recommended": {
+      "count": 167988,
+      "pct": 15.349626420056083
+    },
+    "helpfulness": {
+      "count": 561592,
+      "pct": 51.31454270836093
+    },
+    "total_feedback_count": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "total_neg_feedback_count": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "total_pos_feedback_count": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "submission_time": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "review_text": {
+      "count": 1444,
+      "pct": 0.13194311826178648
+    },
+    "review_title": {
+      "count": 310654,
+      "pct": 28.385496856299874
+    },
+    "skin_tone": {
+      "count": 170539,
+      "pct": 15.582719837428535
+    },
+    "eye_color": {
+      "count": 209628,
+      "pct": 19.154412738907048
+    },
+    "skin_type": {
+      "count": 111557,
+      "pct": 10.193336872527778
+    },
+    "hair_color": {
+      "count": 226768,
+      "pct": 20.720551968136284
+    },
+    "product_id": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "product_name": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "brand_name": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "price_usd": {
+      "count": 0,
+      "pct": 0.0
+    }
+  },
+  "product_join": {
+    "review_unique_product_ids": 2351,
+    "matching_unique_product_ids": 2351,
+    "review_rows_unmatched_to_product_table": 0,
+    "review_primary_categories": {
+      "Skincare": 1094411
+    },
+    "review_secondary_categories_top20": {
+      "Moisturizers": 297399,
+      "Treatments": 222042,
+      "Cleansers": 200604,
+      "Mini Size": 85498,
+      "Eye Care": 74999,
+      "Masks": 70531,
+      "Lip Balms & Treatments": 61688,
+      "Sunscreen": 41139,
+      "Value & Gift Sets": 12099,
+      "Self Tanners": 11942,
+      "Wellness": 10530,
+      "High Tech Tools": 5925,
+      "Shop by Concern": 15
+    }
+  },
+  "top_products_by_review_count": [
+    {
+      "product_id": "P420652",
+      "product_name": "Lip Sleeping Mask Intense Hydration with Vitamin C",
+      "reviews": 16138
+    },
+    {
+      "product_id": "P7880",
+      "product_name": "Soy Hydrating Gentle Face Cleanser",
+      "reviews": 8736
+    },
+    {
+      "product_id": "P218700",
+      "product_name": "100 percent Pure Argan Oil",
+      "reviews": 7763
+    },
+    {
+      "product_id": "P248407",
+      "product_name": "Ultra Repair Cream Intense Hydration",
+      "reviews": 7547
+    },
+    {
+      "product_id": "P269122",
+      "product_name": "Alpha Beta Extra Strength Daily Peel Pads",
+      "reviews": 7414
+    },
+    {
+      "product_id": "P394639",
+      "product_name": "The True Cream Aqua Bomb",
+      "reviews": 7294
+    },
+    {
+      "product_id": "P417238",
+      "product_name": "Green Clean Makeup Removing Cleansing Balm",
+      "reviews": 6169
+    },
+    {
+      "product_id": "P450271",
+      "product_name": "Green Clean Makeup Meltaway Cleansing Balm Limited Edition Jumbo",
+      "reviews": 6169
+    },
+    {
+      "product_id": "P427421",
+      "product_name": "Protini Polypeptide Firming Refillable Moisturizer",
+      "reviews": 6063
+    },
+    {
+      "product_id": "P411387",
+      "product_name": "Superfood Antioxidant Cleanser",
+      "reviews": 5864
+    }
+  ]
+}
