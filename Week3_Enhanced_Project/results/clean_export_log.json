@@ -1,0 +1,18 @@
+{
+  "source_rows": 1094411,
+  "exported": 1092967,
+  "missing_text": 1444,
+  "invalid_rating_after_text": 0,
+  "invalid_date_exported": 0,
+  "price_flags_exported": 45769,
+  "duplicate_candidates_exported": 517,
+  "price_fence_usd": 117.5,
+  "duplicate_rule": "Repeated normalized author, product, date, rating and text hash, flagged only. Hash collisions are possible.",
+  "fields_excluded": [
+    "author_id",
+    "skin_tone",
+    "skin_type",
+    "eye_color",
+    "hair_color"
+  ]
+}
