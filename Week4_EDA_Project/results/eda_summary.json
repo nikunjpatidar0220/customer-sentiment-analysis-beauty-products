@@ -1,0 +1,347 @@
+{
+  "checks": {
+    "input_rows": 1092967,
+    "bad_rating": 0,
+    "bad_date": 0,
+    "blank_text": 0,
+    "invalid_price": 0,
+    "missing_price": 0,
+    "unmatched_catalog": 0,
+    "duplicate_candidates": 517,
+    "price_flags": 45769,
+    "price_flag_mismatch": 0,
+    "analysis_rows": 1092450,
+    "bad_log_price": 0,
+    "bad_trig": 0,
+    "bad_word_count": 0
+  },
+  "validation_pass": {
+    "source_order_violations": true,
+    "bad_rating": true,
+    "bad_date": true,
+    "blank_text": true,
+    "invalid_price": true,
+    "price_flag_mismatch": true,
+    "bad_log_price": true,
+    "bad_trig": true,
+    "bad_word_count": true,
+    "row_reconciliation": true
+  },
+  "split_counts": {
+    "train": 433534,
+    "validation": 417215,
+    "test": 241701
+  },
+  "spearman_price_rating": 0.007854337202975596,
+  "spearman_n": 1092450,
+  "groups": {
+    "category": [
+      {
+        "group": "Skincare",
+        "n": 1092450,
+        "mean_rating": 4.299061741956153,
+        "low_share": 0.10436907867636963,
+        "high_share": 0.8208183440889744,
+        "middle_share": 0.07481257723465605
+      }
+    ],
+    "year": [
+      {
+        "group": "2008",
+        "n": 2761,
+        "mean_rating": 4.45309670409272,
+        "low_share": 0.06446939514668598,
+        "high_share": 0.8714233973198117,
+        "middle_share": 0.06410720753350235
+      },
+      {
+        "group": "2009",
+        "n": 9709,
+        "mean_rating": 4.458131630445978,
+        "low_share": 0.0671541868369554,
+        "high_share": 0.8733134205376455,
+        "middle_share": 0.05953239262539911
+      },
+      {
+        "group": "2010",
+        "n": 13474,
+        "mean_rating": 4.4571025679085645,
+        "low_share": 0.061674335757755674,
+        "high_share": 0.879323140863886,
+        "middle_share": 0.05900252337835832
+      },
+      {
+        "group": "2011",
+        "n": 12416,
+        "mean_rating": 4.44982280927835,
+        "low_share": 0.0701514175257732,
+        "high_share": 0.8770940721649485,
+        "middle_share": 0.05275451030927835
+      },
+      {
+        "group": "2012",
+        "n": 11798,
+        "mean_rating": 4.4458382776741825,
+        "low_share": 0.07018138667570775,
+        "high_share": 0.8706560433971859,
+        "middle_share": 0.059162569927106286
+      },
+      {
+        "group": "2013",
+        "n": 15531,
+        "mean_rating": 4.395402742901294,
+        "low_share": 0.09046423282467324,
+        "high_share": 0.853905093039727,
+        "middle_share": 0.055630674135599766
+      },
+      {
+        "group": "2014",
+        "n": 18159,
+        "mean_rating": 4.317969051159205,
+        "low_share": 0.11090919103474861,
+        "high_share": 0.8293958918442645,
+        "middle_share": 0.05969491712098684
+      },
+      {
+        "group": "2015",
+        "n": 21590,
+        "mean_rating": 4.2688744789254285,
+        "low_share": 0.12570634553033813,
+        "high_share": 0.8087077350625289,
+        "middle_share": 0.06558591940713293
+      },
+      {
+        "group": "2016",
+        "n": 33137,
+        "mean_rating": 4.303769200591484,
+        "low_share": 0.11533934876422126,
+        "high_share": 0.8192352958928086,
+        "middle_share": 0.06542535534297009
+      },
+      {
+        "group": "2017",
+        "n": 54582,
+        "mean_rating": 4.35399948701037,
+        "low_share": 0.09809094573302554,
+        "high_share": 0.8369609028617493,
+        "middle_share": 0.06494815140522517
+      },
+      {
+        "group": "2018",
+        "n": 97992,
+        "mean_rating": 4.3443954608539475,
+        "low_share": 0.10569230141236019,
+        "high_share": 0.8305167768797452,
+        "middle_share": 0.06379092170789452
+      },
+      {
+        "group": "2019",
+        "n": 142385,
+        "mean_rating": 4.240299188819047,
+        "low_share": 0.12322927274642693,
+        "high_share": 0.801390595919514,
+        "middle_share": 0.07538013133405906
+      },
+      {
+        "group": "2020",
+        "n": 215328,
+        "mean_rating": 4.207432382226185,
+        "low_share": 0.11874442710655372,
+        "high_share": 0.7933989077128846,
+        "middle_share": 0.08785666518056175
+      },
+      {
+        "group": "2021",
+        "n": 201887,
+        "mean_rating": 4.321348080857113,
+        "low_share": 0.09455289345029645,
+        "high_share": 0.8275817660374368,
+        "middle_share": 0.07786534051226676
+      },
+      {
+        "group": "2022",
+        "n": 192197,
+        "mean_rating": 4.338366363678934,
+        "low_share": 0.08999099881892017,
+        "high_share": 0.8341129153941008,
+        "middle_share": 0.07589608578697898
+      },
+      {
+        "group": "2023",
+        "n": 49504,
+        "mean_rating": 4.290097769877182,
+        "low_share": 0.11094053005817711,
+        "high_share": 0.8175500969618616,
+        "middle_share": 0.07150937297996121
+      }
+    ],
+    "price_band": [
+      {
+        "group": "25_to_62",
+        "n": 542899,
+        "mean_rating": 4.305922464399456,
+        "low_share": 0.10379462846680505,
+        "high_share": 0.8229228641054782,
+        "middle_share": 0.07328250742771676
+      },
+      {
+        "group": "over_62",
+        "n": 272527,
+        "mean_rating": 4.322037816436537,
+        "low_share": 0.09211931294880875,
+        "high_share": 0.8321634186704436,
+        "middle_share": 0.07571726838074759
+      },
+      {
+        "group": "up_to_25",
+        "n": 277024,
+        "mean_rating": 4.263013312925956,
+        "low_share": 0.11754577220746217,
+        "high_share": 0.8055330946055216,
+        "middle_share": 0.0769211331870163
+      }
+    ],
+    "negation": [
+      {
+        "group": "0",
+        "n": 497193,
+        "mean_rating": 4.53200467424119,
+        "low_share": 0.05965088004054763,
+        "high_share": 0.8980536733220299,
+        "middle_share": 0.04229544663742249
+      },
+      {
+        "group": "1",
+        "n": 595257,
+        "mean_rating": 4.1044943612590865,
+        "low_share": 0.14172029896330493,
+        "high_share": 0.7563069396915953,
+        "middle_share": 0.10197276134509968
+      }
+    ],
+    "subcategory": [
+      {
+        "group": "Cleansers",
+        "n": 200229,
+        "mean_rating": 4.343986135874424,
+        "low_share": 0.09787792977041287,
+        "high_share": 0.832331979883034,
+        "middle_share": 0.0697900903465532
+      },
+      {
+        "group": "Eye Care",
+        "n": 74901,
+        "mean_rating": 4.178635799255017,
+        "low_share": 0.11711459126046381,
+        "high_share": 0.7908839668362239,
+        "middle_share": 0.09200144190331237
+      },
+      {
+        "group": "High Tech Tools",
+        "n": 5917,
+        "mean_rating": 4.176271759337502,
+        "low_share": 0.14956903836403582,
+        "high_share": 0.7895893189116107,
+        "middle_share": 0.06084164272435356
+      },
+      {
+        "group": "Lip Balms & Treatments",
+        "n": 61458,
+        "mean_rating": 4.333626216277783,
+        "low_share": 0.10711380129519346,
+        "high_share": 0.8211949624133554,
+        "middle_share": 0.07169123629145108
+      },
+      {
+        "group": "Masks",
+        "n": 70416,
+        "mean_rating": 4.341314473983186,
+        "low_share": 0.10077255169279709,
+        "high_share": 0.8347818677573279,
+        "middle_share": 0.06444558054987502
+      },
+      {
+        "group": "Mini Size",
+        "n": 85365,
+        "mean_rating": 4.285608856088561,
+        "low_share": 0.10885023135945646,
+        "high_share": 0.8103672465296081,
+        "middle_share": 0.0807825221109354
+      },
+      {
+        "group": "Moisturizers",
+        "n": 296987,
+        "mean_rating": 4.3173808954600705,
+        "low_share": 0.09815581153383818,
+        "high_share": 0.8262920599218148,
+        "middle_share": 0.07555212854434706
+      },
+      {
+        "group": "Self Tanners",
+        "n": 11923,
+        "mean_rating": 4.08034890547681,
+        "low_share": 0.16019458190052838,
+        "high_share": 0.7551790656713915,
+        "middle_share": 0.08462635242808018
+      },
+      {
+        "group": "Shop by Concern",
+        "n": 15,
+        "mean_rating": 4.266666666666667,
+        "low_share": 0.13333333333333333,
+        "high_share": 0.8666666666666667,
+        "middle_share": 0.0
+      },
+      {
+        "group": "Sunscreen",
+        "n": 41096,
+        "mean_rating": 4.166926221530076,
+        "low_share": 0.13804263188631496,
+        "high_share": 0.7770099279735254,
+        "middle_share": 0.08494744014015963
+      },
+      {
+        "group": "Treatments",
+        "n": 221546,
+        "mean_rating": 4.304036182102137,
+        "low_share": 0.10091809375930957,
+        "high_share": 0.8275662842028292,
+        "middle_share": 0.07151562203786122
+      },
+      {
+        "group": "Value & Gift Sets",
+        "n": 12088,
+        "mean_rating": 4.268448047650563,
+        "low_share": 0.11292190602250166,
+        "high_share": 0.8110522832561218,
+        "middle_share": 0.07602581072137657
+      },
+      {
+        "group": "Wellness",
+        "n": 10509,
+        "mean_rating": 4.172138167285184,
+        "low_share": 0.12684365781710916,
+        "high_share": 0.7815206013892854,
+        "middle_share": 0.09163574079360548
+      }
+    ],
+    "price_flag": [
+      {
+        "group": "0",
+        "n": 1046693,
+        "mean_rating": 4.299419218433676,
+        "low_share": 0.104794815671835,
+        "high_share": 0.8207764836489783,
+        "middle_share": 0.07442870067918674
+      },
+      {
+        "group": "1",
+        "n": 45757,
+        "mean_rating": 4.290884454837511,
+        "low_share": 0.09463032978560658,
+        "high_share": 0.8217759031405031,
+        "middle_share": 0.08359376707389034
+      }
+    ]
+  }
+}

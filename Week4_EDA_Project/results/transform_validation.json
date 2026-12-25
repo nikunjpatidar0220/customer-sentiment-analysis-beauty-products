@@ -1,0 +1,15 @@
+{
+  "rows": 1092450,
+  "train_rows": 433534,
+  "train_scaled_mean": 3.0628791849969673e-16,
+  "train_scaled_variance": 1.0,
+  "unseen_category_rows": 0,
+  "error_count": 0,
+  "checks_pass": {
+    "alignment_and_values": true,
+    "row_count": true,
+    "train_mean_near_zero": true,
+    "train_variance_near_one": true,
+    "no_target_in_predictors": true
+  }
+}

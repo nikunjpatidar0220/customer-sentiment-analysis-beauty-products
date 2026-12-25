@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "rows": 1092450,
+    "key_order_errors": 0,
+    "invalid_target": 0,
+    "invalid_date": 0,
+    "split_errors": 0,
+    "band_errors": 0,
+    "log_errors": 0,
+    "cycle_errors": 0,
+    "invalid_counts": 0,
+    "invalid_binary": 0,
+    "missing_category": 0,
+    "flag_errors": 0
+  },
+  "split_counts": {
+    "train": 433534,
+    "validation": 417215,
+    "test": 241701
+  },
+  "checks_pass": {
+    "key_order_errors": true,
+    "invalid_target": true,
+    "invalid_date": true,
+    "split_errors": true,
+    "band_errors": true,
+    "log_errors": true,
+    "cycle_errors": true,
+    "invalid_counts": true,
+    "invalid_binary": true,
+    "missing_category": true,
+    "flag_errors": true,
+    "row_count_matches": true,
+    "split_counts_match": true
+  }
+}
