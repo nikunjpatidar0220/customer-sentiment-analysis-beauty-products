@@ -1,0 +1,260 @@
+{
+  "seed": 42,
+  "sampling": "Pandas hash of source_file and source_record modulo 5 equals 0",
+  "target": "1 if rating <= 2, else 0",
+  "counts": {
+    "train": {
+      "n": 86303,
+      "positive": 9415
+    },
+    "validation": {
+      "n": 83881,
+      "positive": 9047
+    },
+    "test": {
+      "n": 48703,
+      "positive": 4607
+    }
+  },
+  "candidates": [
+    {
+      "family": "logistic_tabular",
+      "parameter": 0.1,
+      "validation_ap": 0.20414180269630702
+    },
+    {
+      "family": "logistic_tabular",
+      "parameter": 1,
+      "validation_ap": 0.20413974214236214
+    },
+    {
+      "family": "logistic_tabular",
+      "parameter": 10,
+      "validation_ap": 0.20412819418394904
+    },
+    {
+      "family": "decision_tree",
+      "parameter": 4,
+      "validation_ap": 0.20138407191325122
+    },
+    {
+      "family": "decision_tree",
+      "parameter": 8,
+      "validation_ap": 0.20806779257405145
+    },
+    {
+      "family": "decision_tree",
+      "parameter": 12,
+      "validation_ap": 0.20979518985469592
+    },
+    {
+      "family": "logistic_text",
+      "parameter": 0.1,
+      "validation_ap": 0.655831237535902
+    },
+    {
+      "family": "logistic_text",
+      "parameter": 1,
+      "validation_ap": 0.7735238544720576
+    },
+    {
+      "family": "logistic_text",
+      "parameter": 4,
+      "validation_ap": 0.7873689847241108
+    }
+  ],
+  "selected_family": "logistic_text",
+  "selection": "Highest validation average precision; threshold maximizes validation F2",
+  "results": {
+    "baseline": {
+      "validation": {
+        "n": 83881,
+        "positive": 9047,
+        "threshold": 0.5,
+        "accuracy": 0.8921448242152573,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "f2": 0.0,
+        "average_precision": 0.10785517578474267,
+        "brier": 0.09622396752488399,
+        "tn": 74834,
+        "fp": 0,
+        "fn": 9047,
+        "tp": 0
+      },
+      "test": {
+        "n": 48703,
+        "positive": 4607,
+        "threshold": 0.5,
+        "accuracy": 0.9054062378087592,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "f2": 0.0,
+        "average_precision": 0.09459376219124078,
+        "brier": 0.08585599237460702,
+        "tn": 44096,
+        "fp": 0,
+        "fn": 4607,
+        "tp": 0
+      }
+    },
+    "logistic_tabular": {
+      "parameter": 0.1,
+      "validation": {
+        "n": 83881,
+        "positive": 9047,
+        "threshold": 0.09726712414869762,
+        "accuracy": 0.5441518341459926,
+        "balanced_accuracy": 0.6444836946340501,
+        "precision": 0.16188667006440255,
+        "recall": 0.7724107438930032,
+        "f1": 0.267672801792657,
+        "f2": 0.4403054666431434,
+        "average_precision": 0.20414180269630702,
+        "brier": 0.09158744346251949,
+        "tn": 38656,
+        "fp": 36178,
+        "fn": 2059,
+        "tp": 6988
+      },
+      "test": {
+        "n": 48703,
+        "positive": 4607,
+        "threshold": 0.09726712414869762,
+        "accuracy": 0.536250333655011,
+        "balanced_accuracy": 0.649818204525958,
+        "precision": 0.14407886922437343,
+        "recall": 0.7898849576731062,
+        "f1": 0.2437047950709885,
+        "f2": 0.41650452100263247,
+        "average_precision": 0.17680492083120639,
+        "brier": 0.08282055351123596,
+        "tn": 22478,
+        "fp": 21618,
+        "fn": 968,
+        "tp": 3639
+      }
+    },
+    "decision_tree": {
+      "parameter": 12,
+      "validation": {
+        "n": 83881,
+        "positive": 9047,
+        "threshold": 0.10144927536231885,
+        "accuracy": 0.5658015521989486,
+        "balanced_accuracy": 0.6485520264255407,
+        "precision": 0.16631722658345116,
+        "recall": 0.7540621200397922,
+        "f1": 0.272525716568461,
+        "f2": 0.44180504105898505,
+        "average_precision": 0.20979518985469592,
+        "brier": 0.09230790394995078,
+        "tn": 40638,
+        "fp": 34196,
+        "fn": 2225,
+        "tp": 6822
+      },
+      "test": {
+        "n": 48703,
+        "positive": 4607,
+        "threshold": 0.10144927536231885,
+        "accuracy": 0.5521836437180461,
+        "balanced_accuracy": 0.6453991309448013,
+        "precision": 0.1446982527159321,
+        "recall": 0.7603646624701541,
+        "f1": 0.24312881732370906,
+        "f2": 0.4107934423153599,
+        "average_precision": 0.1885607258166764,
+        "brier": 0.08369206106391909,
+        "tn": 23390,
+        "fp": 20706,
+        "fn": 1104,
+        "tp": 3503
+      }
+    },
+    "logistic_text": {
+      "parameter": 4,
+      "validation": {
+        "n": 83881,
+        "positive": 9047,
+        "threshold": 0.1346529363562854,
+        "accuracy": 0.9147125093883001,
+        "balanced_accuracy": 0.9086682772722361,
+        "precision": 0.5656881115969186,
+        "recall": 0.9009616447441141,
+        "f1": 0.6950034106412005,
+        "f2": 0.8054825384904243,
+        "average_precision": 0.7873689847241108,
+        "brier": 0.042323643959269734,
+        "tn": 68576,
+        "fp": 6258,
+        "fn": 896,
+        "tp": 8151
+      },
+      "test": {
+        "n": 48703,
+        "positive": 4607,
+        "threshold": 0.1346529363562854,
+        "accuracy": 0.9226947005317948,
+        "balanced_accuracy": 0.9136700245225367,
+        "precision": 0.5563286058335564,
+        "recall": 0.9025396136314304,
+        "f1": 0.6883536131114973,
+        "f2": 0.802640722724114,
+        "average_precision": 0.7939398379289918,
+        "brier": 0.036547347078485705,
+        "tn": 40780,
+        "fp": 3316,
+        "fn": 449,
+        "tp": 4158
+      }
+    }
+  },
+  "selected_test_by_year": {
+    "2022": {
+      "n": 38750,
+      "positive": 3499,
+      "threshold": 0.1346529363562854,
+      "accuracy": 0.9231225806451613,
+      "balanced_accuracy": 0.9139831276862181,
+      "precision": 0.5448430493273543,
+      "recall": 0.9028293798228065,
+      "f1": 0.6795740561471443,
+      "f2": 0.7979690815398606,
+      "average_precision": 0.7852742876036617,
+      "brier": 0.03581189585388852,
+      "tn": 32612,
+      "fp": 2639,
+      "fn": 340,
+      "tp": 3159
+    },
+    "2023": {
+      "n": 9953,
+      "positive": 1108,
+      "threshold": 0.1346529363562854,
+      "accuracy": 0.9210288355269768,
+      "balanced_accuracy": 0.9125420652105148,
+      "precision": 0.5960620525059666,
+      "recall": 0.9016245487364621,
+      "f1": 0.7176724137931034,
+      "f2": 0.8177799607072691,
+      "average_precision": 0.8227750576606505,
+      "brier": 0.03941067823021294,
+      "tn": 8168,
+      "fp": 677,
+      "fn": 109,
+      "tp": 999
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "sklearn": "1.10.0",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5"
+  },
+  "elapsed_seconds": 69.93
+}
